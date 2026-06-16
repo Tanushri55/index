@@ -1,0 +1,70 @@
+<html>
+    <head>
+        <title></title>
+        <style>
+            *{
+                box-sizing:border-box;
+            }
+            body{
+                margin:0;
+                padding:0;
+            }
+            .header{
+                display:flex;
+                gap:20px;
+                margin:20px;
+                padding:20px;
+            }
+            .container{
+                height:100vh;
+                width:100%;
+                background:linear-gradient(rgba(0,0,0,0.5),url(jungkook.jpg));
+                background-size:cover;
+            }
+            .navbar{
+                display:flex;
+                gap:30px;
+                background-color:black;
+                color:white;
+                padding:20px;
+            }
+            .navbar-menu ,a{
+                text-decoration:none;
+                color:white;
+
+            }
+            .navbar a:hover{
+                color:yellow;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <div class="logo">
+                <span>Topkart</span>
+            </div>
+            <div class="search">
+                <select>
+                    <option>All cetegories</option>
+                    <option>......</option>
+                </select>
+                <input type="text" placeholder="what do yoy want">
+                <button>Search</button>
+            </div>
+        </div>
+        <div class="container">
+        <div class="navbar">
+            <div class="navbar-menu">
+                <a href="#">All DepartMents</a>
+            </div>
+                <a class="active">Home</a>
+                <a class="#">About us</a>
+                <a class="#">Shop</a>
+                <a class="#">Collection</a>
+                <a class="#">Contact</a>
+                <a class="#">Orders</a>
+        </div>
+        </div>
+    </body>
+</html>
